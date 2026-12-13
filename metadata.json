@@ -1,0 +1,8 @@
+{
+  "name": "ATHLOTEX — Apparel, Supplements & Performance",
+  "description": "Official ATHLOTEX e-commerce platform in Doha, Qatar. Luxury athletic apparel and performance sports nutrition built for movement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

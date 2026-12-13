@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --font-wordmark: "Michroma", "Sora", sans-serif;
+  --font-sans: "Manrope", "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+  --font-display: "Sora", "Space Grotesk", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-chalk: #F4F3EE;
+  --color-carbon: #111310;
+  --color-lime-pulse: #C7F36B;
+  --color-steel: #858B82;
+  --color-surface: #E9EAE4;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #F4F3EE;
+    color: #111310;
+  }
+
+  html[lang="ar"] {
+    font-family: "IBM Plex Sans Arabic", "Manrope", sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  html[lang="ar"] h1,
+  html[lang="ar"] h2,
+  html[lang="ar"] h3,
+  html[lang="ar"] .font-display {
+    font-family: "IBM Plex Sans Arabic", "Sora", sans-serif;
+  }
+}
+
+.font-wordmark {
+  font-family: var(--font-wordmark);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Infinite right-to-left partner marquee */
+@keyframes athlotexMarqueeRtl {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.athlotex-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: athlotexMarqueeRtl 34s linear infinite;
+  will-change: transform;
+}
+
+.athlotex-marquee-wrap:hover .athlotex-marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .athlotex-marquee-track {
+    animation: none;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
